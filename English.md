@@ -12,9 +12,11 @@
 
 
 #### Setting options
+*General*
 
-`apiKey` Your API key from sms77.io. The option can also be defined as environment
-variable SMS77_API_KEY.
+`apiKey` Your API key from Sms77.io.
+
+*SMS*
 
 `debug` Enable the debug function if you don't want to actually send
 your SMS, but test the dispatch.
