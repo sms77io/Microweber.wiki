@@ -2,7 +2,7 @@
 
 1. `unzip -d /path/to/microweber/userfiles/modules/admin <archive_name>.zip`
 2. Admin: Go to `Modules`, filter `Admin modules` & `Uninstalled` and select `Sms77` for installation
-3. After page reload click the module and enter your API key - see [screenshot](_screenshots/settings.png)
+3. After page reload click the module and enter your API key - see [screenshot(https://github.com/sms77io/Microweber/_screenshots/settings.png)
 
 ## Features
 
