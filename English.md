@@ -10,8 +10,6 @@
 
 ### Options
 
-
-#### Setting options
 *General*
 
 `apiKey` Your API key from Sms77.io.
