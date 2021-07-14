@@ -19,15 +19,15 @@
 `debug` Enable the debug function if you don't want to actually send
 your SMS, but test the dispatch.
 
-`delay` A value in _Unix timestamp_ or format _yyyy-mm-dd hh:ii_ sends the SMS at the time you set
+`delay` A value in _Unix timestamp_ or format _yyyy-mm-dd hh:ii_ sends the SMS at the time you set.
 
-`flash` Enable to send as flash SMS directly displayed in the receivers display
+`flash` Enable to send as flash SMS directly displayed in the receivers display.
 
 `foreign_id` Enter value to be returned on callbacks. Max. 64 characters, allowed characters: `a-z, A-Z, 0-9, .-_@`.
 
 `from` Set a custom sender name overriding the default one - a maximum of 11 alphanumeric or 16 numeric characters.
 
-`label` Specify a [label](https://help.sms77.io/en/labels-1) for custom usage
+`label` Specify a [label](https://help.sms77.io/en/labels-1) for custom usage. Max. 100 characters, allowed characters: `a-z, A-Z, 0-9, .-_@`.
 
 `no_reload` Disables reload block and enables resending of identical messages within 180 seconds after
 sending.
