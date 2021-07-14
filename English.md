@@ -7,6 +7,7 @@
 ## Features
 
 - Bulk message users - see [screenshot](https://github.com/sms77io/Microweber/blob/master/_screenshots/sms_bulk.png)
+  - Filter users by `is_active`, `is_admin`, `is_verified`
 
 ### Options
 
