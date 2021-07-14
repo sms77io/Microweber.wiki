@@ -6,7 +6,7 @@
 
 ## Features
 
-- Bulk message users - see [screenshot](_screenshots/sms_bulk.png)
+- Bulk message users - see [screenshot](https://github.com/sms77io/Microweber/_screenshots/sms_bulk.png)
 
 ### Options
 
